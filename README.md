@@ -4,6 +4,8 @@ A working prototype of a distributed document search service demonstrating enter
 
 ## Architecture
 
+![Architecture Diagram](./diagram.png)
+
 ```
 User → Express App (simulates API Gateway with rate limiting + auth)
      ├── POST /documents → S3 (local FS) → PostgreSQL → RabbitMQ → 202 Accepted
